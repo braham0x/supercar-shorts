@@ -1,0 +1,10 @@
+# Media — stock footage, rendered Shorts, music
+footage/
+clips/
+music/
+# Secrets — never commit
+.env
+*.key
+*.pem
+# OS
+.DS_Store
