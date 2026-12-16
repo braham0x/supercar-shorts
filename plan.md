@@ -58,3 +58,11 @@ Format: YouTube Shorts, cinematic shots / transition videos of supercars
   cooking up the story/script himself (2026-11-27 ~20:33 WAT). No work
   until he brings the story — then it becomes script + narrator character +
   scenes, same machine as the Pratfall Effect stickman video.
+
+## Reference edits Braham wants (2026-12-15)
+- bmDx8dUJ4FU (2.9M views, 8s): top text hook "CAR GHOST DOESN'T EXIST", big 3-2-1 countdown over drift, payoff "BMW: ARE YOU SURE?" + freeze frame + skull emoji.
+- LzWsIluiWEE (1.7M, 10s): black screen, Lambo logo zoom-in, then fast whip/zoom cuts in garage, phonk, dark grade, editor watermark.
+- dr9sBlF8QUM (142k, 8s): "SUPER CAR? X" top text whole video, night highway launch, payoff text flips to "SUPER ROCKET" + freeze + skull.
+- uJgSTkz319M (60s): "Name a car for an edit" comment-bait format, face cam typing the comment, glowing text.
+Formula: 8-10s, big hook text at top, setup/countdown, payoff freeze + skull, phonk beat, dark grade, loopable. NOT 40s cinematic.
+Reference files: ~/workspace/supercar-shorts/reference/ (analysis only, never repost).

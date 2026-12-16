@@ -8,3 +8,4 @@ music/
 *.pem
 # OS
 .DS_Store
+reference/*.mp4
