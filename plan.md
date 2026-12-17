@@ -66,3 +66,7 @@ Format: YouTube Shorts, cinematic shots / transition videos of supercars
 - uJgSTkz319M (60s): "Name a car for an edit" comment-bait format, face cam typing the comment, glowing text.
 Formula: 8-10s, big hook text at top, setup/countdown, payoff freeze + skull, phonk beat, dark grade, loopable. NOT 40s cinematic.
 Reference files: ~/workspace/supercar-shorts/reference/ (analysis only, never repost).
+
+## Queue state
+- 2026-12-17: Lambo v3 POSTED https://youtube.com/shorts/PrlAmfBG4to "SUPER CAR? No... SUPER ROCKET 💀 #shorts #lamborghini #supercar" (public, not made for kids). Old silent Bentley v1 https://youtube.com/shorts/3x1Zr8Q2RSU DELETED after replacement live.
+- Next: rebuild Bentley cut in new style (8-10s hook/countdown/payoff freeze+skull, dark grade, phonk) from clips/revnox-01-bentley-*.mp4 footage, frame-check car. Then Aston Martin similarly. Then new cars Pexels free stock only. Ferrari SF90 blocked on Pexels downloads (Braham to grab clips).
