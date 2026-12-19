@@ -69,4 +69,6 @@ Reference files: ~/workspace/supercar-shorts/reference/ (analysis only, never re
 
 ## Queue state
 - 2026-12-17: Lambo v3 POSTED https://youtube.com/shorts/PrlAmfBG4to "SUPER CAR? No... SUPER ROCKET 💀 #shorts #lamborghini #supercar" (public, not made for kids). Old silent Bentley v1 https://youtube.com/shorts/3x1Zr8Q2RSU DELETED after replacement live.
-- Next: rebuild Bentley cut in new style (8-10s hook/countdown/payoff freeze+skull, dark grade, phonk) from clips/revnox-01-bentley-*.mp4 footage, frame-check car. Then Aston Martin similarly. Then new cars Pexels free stock only. Ferrari SF90 blocked on Pexels downloads (Braham to grab clips).
+- 2026-12-18: Bentley v4 (~/workspace/proactivity/revnox-bentley-v4/) REJECTED by Braham — "the cinematic shots are too poor". Do NOT post v4.
+- 2026-12-18: Bentley v5 built with the new editing/motion skills Braham sent that day, frame-checked, NOT posted: ~/workspace/proactivity/revnox-bentley-v5/revnox-bentley-v5.mp4 (8.1s, 1080x1920, one black Continental GT throughout, cinematic grade, no driving shot in owned footage). Braham APPROVED 2026-12-19 ("Post Bentley v5 on Dec 20") — post v5 on the next scheduled run (Dec 20 ~06:20 WAT).
+- Next after Bentley decision: Aston Martin similarly (new skills, native-res crops, real grade). Then new cars Pexels free stock only. Ferrari SF90 blocked on Pexels downloads (Braham to grab clips).
